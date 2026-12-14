@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spoor – ondersteuning</title>
+<meta name="description" content="Spoor: meten, verkennen en verwerken voor natuurkunde en scheikunde. Ondersteuning en privacy.">
+<link rel="icon" href="logo.svg">
+<style>
+:root{--ink:#1d1d1f;--muted:#6e6e73;--blue:#0071e3}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;color:var(--ink);letter-spacing:-.01em;
+  background:radial-gradient(1200px 500px at 50% -160px,#fff,rgba(255,255,255,0) 70%),linear-gradient(180deg,#f3f4f7,#e7e9ee) fixed;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:48px 22px 80px}
+.brand{display:flex;align-items:center;gap:12px;font:650 28px/1 -apple-system,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.02em}
+.brand img{width:48px;height:48px;border-radius:12px}
+.card{background:rgba(255,255,255,.62);backdrop-filter:saturate(1.6) blur(26px);-webkit-backdrop-filter:saturate(1.6) blur(26px);border-radius:22px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 .5px rgba(30,34,50,.10),0 8px 28px rgba(30,34,50,.08);padding:22px 26px;margin:22px 0}
+h1{font:700 40px/1.1 -apple-system,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.03em;margin:34px 0 8px}
+h2{font-size:20px;margin:0 0 6px}
+.muted{color:var(--muted)}
+a{color:var(--blue);text-decoration:none}
+.bar{height:4px;border-radius:4px;background:linear-gradient(90deg,#7b5cff,#3f6bff 18%,#25b8ff 32%,#2fe08a 46%,#b8e93c 58%,#ffcf3a 68%,#ff8a2b 80%,#ff3b30);margin:26px 0}
+</style>
+</head>
+<body>
+<main>
+ <div class="brand"><img src="logo.svg" alt="">Spoor</div>
+ <h1>Meten, verkennen en verwerken.</h1>
+ <p class="muted">Spoor is een practicum- en onderzoeksapp voor natuurkunde en scheikunde: sensoren van je iPhone of iPad, videometen, schakelingen, spectrometer, simulaties en modelleren in één app.</p>
+ <div class="bar"></div>
+
+ <div class="card">
+  <h2>Hulp nodig?</h2>
+  <p>Meld je vraag of probleem via <a href="https://github.com/Martijn-Bongiovanni/spoor-app/issues">de meldingenpagina</a> (gratis GitHub-account nodig). Vermeld je toestel (iPhone of iPad), de iOS-versie en wat je probeerde te doen.</p>
+ </div>
+
+ <div class="card">
+  <h2>Veelgestelde vragen</h2>
+  <p><b>Geeft een sensor geen waarde?</b> Niet elk toestel heeft elke sensor (een iPad zonder mobiel netwerk heeft bijvoorbeeld geen GPS). Gaf je eerder geen toestemming, zet die dan aan bij Instellingen › Spoor.</p>
+  <p><b>Hoe krijg ik een meting op de computer?</b> Open de meting bij Metingen en tik op het deel-symbool: kies AirDrop, Mail of Bewaar in Bestanden. Het CSV-bestand opent in Spoor op Windows en Mac, en in Excel.</p>
+  <p><b>Kan ik een CMA-meetkast of Arduino aansluiten?</b> Nee, iOS staat geen USB-meetkasten toe. Gebruik daarvoor Spoor op Windows of Mac.</p>
+ </div>
+
+ <div class="card" id="privacy">
+  <h2>Privacy</h2>
+  <p>Spoor verzamelt geen persoonsgegevens. Er is geen account, geen reclame en geen analyse- of trackingdienst, en de app maakt geen verbinding met servers van de maker. Lees het volledige <a href="privacy.html">privacybeleid</a>.</p>
+ </div>
+</main>
+</body>
+</html>
